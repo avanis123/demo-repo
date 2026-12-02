@@ -1,7 +1,7 @@
 FROM python:3.13-slim
 
 RUN apt-get update && \
-    apt-get install -y --only-upgrade \
+    apt-get install -y --no-install-recommends --only-upgrade \
     libzstd1 login.defs passwd && \
     rm -rf /var/lib/apt/lists/*
 
