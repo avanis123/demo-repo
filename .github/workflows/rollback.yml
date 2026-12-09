@@ -10,7 +10,7 @@ on:
 
 jobs:
   rollback:
-    uses: avniijain/cloudguard/.github/workflows/cloudguard-rollback.yml@v1.1
+    uses: avanis123/cloudguard/.github/workflows/cloudguard-rollback.yml@v1.1
     permissions:
       contents: read
       id-token: write

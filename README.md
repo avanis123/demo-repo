@@ -57,7 +57,7 @@ Set these GitHub repository variables:
 - `AZURE_CONTAINER_APP`
 - `ENABLE_DEPLOY` — set to `true` to deploy after publish; otherwise the image is published only
 
-The container listens on port **8080** and exposes `GET /health`. See CloudGuard [docs/using-cloudguard.md](https://github.com/avniijain/cloudguard/blob/main/docs/using-cloudguard.md).
+The container listens on port **8080** and exposes `GET /health`. See CloudGuard [docs/using-cloudguard.md](https://github.com/avanis123/cloudguard/blob/main/docs/using-cloudguard.md).
 
 ## Tests
 
