@@ -2,7 +2,8 @@ FROM python:3.13-slim
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends --only-upgrade \
-    libzstd1 login.defs passwd && \
+    libzstd1 login.defs passwd \
+    openssl openssl-provider-legacy libssl3t64 libc6 libc-bin && \
     rm -rf /var/lib/apt/lists/*
 
 RUN useradd --uid 10001 --shell /usr/sbin/nologin --no-create-home appuser
