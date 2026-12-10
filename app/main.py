@@ -28,7 +28,7 @@ def create_app():
         commit = os.environ.get("APP_COMMIT", "")[:7] or "local"
         return jsonify({
             "service": "bookmarks-demo",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "commit": commit,
         })
 

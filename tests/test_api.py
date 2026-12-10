@@ -25,7 +25,7 @@ def test_info(client, monkeypatch):
     assert response.status_code == 200
     assert response.get_json() == {
         "service": "bookmarks-demo",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "commit": "abcdef0",
     }
 
