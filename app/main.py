@@ -32,8 +32,14 @@ def create_app():
             "commit": commit,
         })
 
+    _health_calls = {"n": 0}
+
     @app.get("/health")
     def health():
+        if os.environ.get("DEMO_FAIL_HEALTH_AFTER_FIRST") == "1":
+            _health_calls["n"] += 1
+            if _health_calls["n"] > 1:
+                return jsonify({"status": "unhealthy"}), 500
         return jsonify({"status": "ok"}), 200
 
     @app.get("/bookmarks")
